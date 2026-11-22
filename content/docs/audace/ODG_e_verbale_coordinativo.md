@@ -21,6 +21,10 @@ toc: true
 ## ODG
 - Far entrare Mattia e Emma nel discord
 - Far entrare Emma nel gruppo whp di immagine
+- com'è andata al Mets?
+- Software vele figo 
+- inalia?
+- vedi riunione di amministrazione 
 ### Abbiamo bisogno di date
 È arrivato il momento nel quale iniziare a fare sul serio
 - Tempistiche cantiere CON DATE
