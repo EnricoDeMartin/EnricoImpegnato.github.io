@@ -19,21 +19,7 @@ toc: true
 
 ---
 ## ODG
-- Far entrare Mattia e Emma nel discord
-### Abbiamo bisogno di date
-- Tempistiche cantiere CON DATE
-- Progettazione CON DATE
-
-- Decretare una volta capite date questione fiera Pordenone (la laura continua a scassare)
-- Mandare nomi staffetta Telethon (chiuse iscrizioni ma almeno mettono dentro qualcuno)
-- Software vele figo totta
-- questione laura (che rischiamo di non fare la sumoth)
-- ⁠questione e-mail da inviare per le aziende che abbiamo trovato al mets
-- ⁠parlare di quello che è stato detto nella riunione con bruno
-- gita fuori porta dai tipi dei compositi
-- scegliere data plenaria dicembre
-- prenotazione casa carlino
-- calendario
+- Prenotazione casa Carlino
 
 ---
 ## Aziende da mandare mail per cose fighe
@@ -49,9 +35,3 @@ toc: true
 - Intesa per capire cosa vogliono da noi
 - Compositech
   per capire cosa fare di terrazze, eventuali altri foil
-
----
-## Questione fiera pordenone:
-Prima di marzo il verniciatore non è disponibile e ad aprile dobbiamo essere in acqua
-
----
