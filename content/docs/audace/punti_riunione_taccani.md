@@ -7,17 +7,21 @@ draft: false
 toc: true
 ---
 ---
-## Questione 1001vela 2027
-
----
-## A che punto Trieste capitale del mare
-
----
 ## Chiedere per problema che se l'uni fa un post qualsiasi su di noi noi siamo fuori dalla sumoth
 Ed eventualmente coinvolgere laura e rettrice
 
 ---
 ## Piano di fattibilità per barca barcolana
+- Dove la facciamo (si trova)
+- La faremmo in 2-3 anni
+- Dove la mettiamo???
+	- Quanto grossa???
 
 ---
 ## Trovare posto per mettere maya e azteca
+
+---
+## salone
+
+---
+## A che punto Trieste capitale del mare
