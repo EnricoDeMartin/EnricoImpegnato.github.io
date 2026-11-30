@@ -17,7 +17,7 @@ toc: true
 | Foil Cantore geometrie        | oggi        | 14/02/27 | s1                                                     |
 | Foil Cantore stratifiche      | 14/02/27    | 21/02/27 | s1                                                     |
 | Foil Simo stratifiche         |             |          |                                                        |
-| Crocette nuove geometrie      | 21/02/27    | 1/03/27  | s1, si sanno solo quando Ale ci dice per la vela nuova |
+| Crocette nuove geometrie      | 01/02/27    | 14/03/27 | s1, si sanno solo quando Ale ci dice per la vela nuova |
 | Crocette nuove stratifiche    | 01/03/27    | 14/03/27 | s1                                                     |
 | Terrazze nuove stratifiche    | 01/03/27    | 14/03/27 | s1                                                     |
 | Verticali stratifiche         |             |          |                                                        |

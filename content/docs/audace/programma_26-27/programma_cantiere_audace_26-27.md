@@ -20,7 +20,7 @@ toc: true
 | Chiudere specchio di poppa               | 01/02/27    | 15/03/26 |                                                          |
 | Preparare superficie scafo Neverina      | oggi        | 01/03/27 |                                                          |
 | Verniciare Neverina                      | 01/03/27    | 01/04/27 |                                                          |
-| Stampo crocette                          | 01/03/27    | 07/04/27 |                                                          |
+| Stampo crocette                          | 14/02/27    | 07/04/27 |                                                          |
 | Stampo gantry                            | 01/02/27    | 01/03/27 |                                                          |
 | Stampo foil Cantore                      |             | 14/04/27 |                                                          |
 | Produzione foil Cantore                  | 14/04/27    | 01/05/27 |                                                          |
