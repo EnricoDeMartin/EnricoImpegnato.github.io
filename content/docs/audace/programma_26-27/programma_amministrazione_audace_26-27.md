@@ -7,15 +7,18 @@ draft: false
 toc: true
 ---
 ---
-## Questione associazione
-- Come si fa?
-- Quali sono le responsabilità 
-- Che tipo di associazione?
-- in caso come ci pariamo il culo
 ## Mail sponsor
 - Armare mandare subbito
 - Intesa?
 - Gli altri sponsor ai quali si pensava di chiedere?
 - Io e Busdon prossimamente vediamo uomo Generali
-##  Rulebook SuMoth e responsabilità del Sulligoi
-## In caso chi potrebbe firmare la carta?
+## Open Badge
+**Quest'anno**
+Una roba al volo si potrebbe fare 1k di elettronica
+Tempo fino a Giugno '27 per spenderli
+- Zugna Luna Rossa
+- Paolo Caris impiantistica barche da regata
+  Fa più parte di aerodinamica per le navi, che è una grossa figata
+- Nevio Sabadin
+
+- 2027 fare programma
