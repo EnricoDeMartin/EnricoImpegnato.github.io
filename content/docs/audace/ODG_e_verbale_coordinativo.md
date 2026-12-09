@@ -19,19 +19,19 @@ toc: true
 
 ---
 ## ODG
-- Prenotazione casa Carlino
+- Far entrare Mattia e Emma nel discord
+- Far entrare Emma nel gruppo whp di immagine
+- com'è andata al Mets?
+- Software vele figo 
+- inalia?
+- vedi riunione di amministrazione 
+### Abbiamo bisogno di date
+È arrivato il momento nel quale iniziare a fare sul serio
+- Tempistiche cantiere CON DATE
+- A che punto siamo con foil CON DATE 
+
+- Decretare una volta capite date questione fiera Pordenone
+- Mandare nomi staffetta Telethon (chiuse iscrizioni ma almeno mettono dentro qualcuno)
+
 
 ---
-## Aziende da mandare mail per cose fighe
-- Ronstan
-- Cyclops
-  Caricabattere e forse upgrade cella di carico
-- Amare Ropes
-  Organizzarsi per fare un giro in azienda per scegliere un po' di cime ASAP
-- SMAR azure (coso per le vele)
-- BLS che magari o ci vendono o regalano filtri
-- SumToZero
-  per corsi
-- Intesa per capire cosa vogliono da noi
-- Compositech
-  per capire cosa fare di terrazze, eventuali altri foil
