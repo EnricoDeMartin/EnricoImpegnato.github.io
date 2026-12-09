@@ -7,23 +7,23 @@ draft: false
 toc: true
 ---
 ---
-## Wishlist INALIA
+## Tabella di marcia
 
-| Pezzo            | Descrizione                                     | Livello figaggine |
-| ---------------- | ----------------------------------------------- | ----------------- |
-| Crocetta         | Flessione prodder e laterali                    | ALTA              |
-| Foil horizontals | Bending moment of foils                         | MEDIA             |
-| Terrazze         | Flessione dei due wingbar su entrambe le murate | BASSA             |
-| Foil verticals   | Flessione in navigazione                        | BASSISSIMA        |
+| Lavoro                        | Data inizio | Scadenza | Note                                                   |
+| ----------------------------- | ----------- | -------- | ------------------------------------------------------ |
+| Specchio di poppa stratifiche | 02/12/26    | 20/12/26 | s1                                                     |
+| Gantry nuovo geometrie        | oggi        | 01/02/27 | s1                                                     |
+| Gantry nuovo stratifiche      | 01/02/27    | 01/03/27 | s1                                                     |
+| Foil Cantore geometrie        | oggi        | 14/02/27 | s1                                                     |
+| Foil Cantore stratifiche      | 14/02/27    | 21/02/27 | s1                                                     |
+| Foil Simo stratifiche         |             |          |                                                        |
+| Crocette nuove geometrie      | 01/02/27    | 14/03/27 | s1, si sanno solo quando Ale ci dice per la vela nuova |
+| Crocette nuove stratifiche    | 01/03/27    | 14/03/27 | s1                                                     |
+| Terrazze nuove stratifiche    | 01/03/27    | 14/03/27 | s1                                                     |
+| Verticali stratifiche         |             |          |                                                        |
+| Verticali stratifiche prepreg |             |          |                                                        |
+| **S1 REPORT**                 | 01/03/2027  | 18/03/27 |                                                        |
 
-### Terrazze
-Strain su i due wingbar su entrambe le murate, se costa troppo eventualmente solo una murata
-### Crocette 
-Strain prodder e laterali
-### Foil horizontals
-Bending moment of foils (main+ and rudder-)
-### Foil verticals
-Flessione dei verticali
 
 ---
 ## Formazione

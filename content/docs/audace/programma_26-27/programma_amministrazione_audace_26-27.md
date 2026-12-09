@@ -7,22 +7,18 @@ draft: false
 toc: true
 ---
 ---
-## Riunione Amministrazione INALIA
-- definire wishlist con misurazioni assieme a Riccardo (è possibile trasmettere i dati al computer di bordo, anche live)
-- mandare wishlist a Emma > che la invia a Lambie
-- Lambie risponde con un preventivo
-- presentare preventivo al cooridnativo, considerando di farci abbassare il prezzo a corrispettivo fornitura nostri dati (non sono disponibili a realizzare una partenrship a titolo gratuito, ma abbastanza aperti a venirici incontro sul prezzo)
-## Questione associazione
-- Come si fa?
-- Quali sono le responsabilità 
-- Che tipo di associazione?
-- come ci si tutela?
-### Tempistiche SuMoth
-### Team Declaration 
-- Scadenza ufficiale 
-- Scadenza nostra
-### Accesso ad account vari
-- Account AUD@sumoth.org
-### Punto sponsor
-### Altro
-- questione 
+## Mail sponsor
+- Armare mandare subbito
+- Intesa?
+- Gli altri sponsor ai quali si pensava di chiedere?
+- Io e Busdon prossimamente vediamo uomo Generali
+## Open Badge
+**Quest'anno**
+Una roba al volo si potrebbe fare 1k di elettronica
+Tempo fino a Giugno '27 per spenderli
+- Zugna Luna Rossa
+- Paolo Caris impiantistica barche da regata
+  Fa più parte di aerodinamica per le navi, che è una grossa figata
+- Nevio Sabadin
+
+- 2027 fare programma
