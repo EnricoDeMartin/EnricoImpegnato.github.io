@@ -11,7 +11,7 @@ toc: true
 - Intesa
 - Gli altri sponsor ai quali si pensava di chiedere
 - Parlato con BLS, ci danno le cose gratis ma per un logo in barca
-  
+	- Fare lista di nuovi sponsor per i prossimi merch/scalo/barca/ecc
 ## Open Badge
 **Quest'anno**
 Una roba al volo si potrebbe fare 1k di elettronica
