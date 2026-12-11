@@ -8,10 +8,10 @@ toc: true
 ---
 ---
 ## Mail sponsor
-- Armare mandare subbito
-- Intesa?
-- Gli altri sponsor ai quali si pensava di chiedere?
-- Io e Busdon prossimamente vediamo uomo Generali
+- Intesa
+- Gli altri sponsor ai quali si pensava di chiedere
+- Parlato con BLS, ci danno le cose gratis ma per un logo in barca
+  
 ## Open Badge
 **Quest'anno**
 Una roba al volo si potrebbe fare 1k di elettronica
