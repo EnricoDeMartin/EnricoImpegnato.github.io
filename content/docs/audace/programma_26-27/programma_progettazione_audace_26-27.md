@@ -66,6 +66,7 @@ Periodo: **Si spera entro S1**
 - Geometrie nuove
 - Layup
 - Stampo MDF
+Giustificazione: risparmio di tot di impatto ambientale passando da alluminio a MDF, stima di migliorabilità su velocità di max efficienza ecc...
 **mk1**
 - Eventualmente stratifiche nuove per farli valere 5 + 5
 - Stampo MDF
@@ -77,18 +78,20 @@ Responsabile: Riki & co
 Periodo: **Parlare con Nino**
 - Nuova geometria (forse profilo ma meh)
 - Nuove stratifiche
-- Monoblocco
+- Monoblocco (risparmio di ~*tot*Kg di adesivi e stucco)
 - Smontabili sempre
 - Nuovo metodo di costruzione
 - ANASTASIAAAAAAAAAAAAAA
 ### Gantry
 Responsabile: **Lore**
 Periodo: **entro inizio 2027**
-- Nuova geometria (ottimizzata in parametrico)
+- Nuova geometria (ottimizzata in parametrico) (anche per meglio molding)
 - Nuove stratifiche (ma sticazzi possiamo usare le stesse)
+Giustificazione: crepa si era formata, allineamento con piastre + vite fatto bene 
 ### Crocetta
 - Nuova geometria (con laterali più lunghi??)
 - Nuova stratifica un po' più leggera (secondario, se avanza tempo)
+Giustificazione: la vela e l'armo stavano male 
 
 ---
 ## 1001Vela
