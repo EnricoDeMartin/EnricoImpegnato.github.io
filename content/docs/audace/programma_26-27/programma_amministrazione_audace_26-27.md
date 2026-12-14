@@ -12,6 +12,7 @@ toc: true
 - Gli altri sponsor ai quali si pensava di chiedere
 - Parlato con BLS, ci danno le cose gratis ma per un logo in barca
 	- Fare lista di nuovi sponsor per i prossimi merch/scalo/barca/ecc
+- Parlato con ST, ci danno le cose gratis e mettiamo un loghetto da qualche parte
 ## Open Badge
 **Quest'anno**
 Una roba al volo si potrebbe fare 1k di elettronica
