@@ -8,6 +8,6 @@ toc: true
 ---
 ---
 ## SMAR-Azure con OpenBadge
-- Parlare con ilTaz
+- Parlare con il Taz
 - Chiedere ai bro in caso quanto verrebbero le licenze
 - Chiedere conferma ai bro per fare corso ad aprile
