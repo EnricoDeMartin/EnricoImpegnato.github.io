@@ -7,6 +7,13 @@ draft: false
 toc: true
 ---
 ---
+## Compositech 16/12/2027
+- Approvvigionamento materiali
+- Core? (pet o altro)
+- Idea di massima delle geometrie
+- Disponibilità e tempistiche
+
+---
 ## Tabella di marcia (Milestones)
 
 | Lavoro                                   | Data inizio       | Scadenza | Note                 |
