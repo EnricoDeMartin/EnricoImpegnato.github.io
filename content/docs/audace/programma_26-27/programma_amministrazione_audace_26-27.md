@@ -23,3 +23,6 @@ Tempo fino a Giugno '27 per spenderli
 - Nevio Sabadin
 
 - 2027 fare programma
+
+## Appartamento malcesine
+- Primi giorni prima dell'inizio della SuMoth mandiamo solo 2 appartamenti?
