@@ -7,6 +7,12 @@ draft: false
 toc: true
 ---
 ---
+## ToDos
+- [ ] Comprare il nastro al teflon per distaccare
+- [ ] Comprare materiali x fare stampo terrazze (h temp)
+- [ ] Comprare lamiere eventualmente
+
+---
 ## Compositech
 - **Approvvigionamento materiali**
   Gli facciamo sapere le stratifiche (di massima) e lui vede con avanzi/campionature
