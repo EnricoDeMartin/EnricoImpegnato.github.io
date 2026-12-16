@@ -7,11 +7,20 @@ draft: false
 toc: true
 ---
 ---
-## Compositech 16/12/2027
-- Approvvigionamento materiali
-- Core? (pet o altro)
-- Idea di massima delle geometrie
-- Disponibilità e tempistiche
+## Compositech
+- **Approvvigionamento materiali**
+  Gli facciamo sapere le stratifiche (di massima) e lui vede con avanzi/campionature
+- **Core**
+  Prova a usare il nostro
+  Mandare Scheda tecnica nostro
+  Eventualmente cercare alternartive
+- **Geometrie**
+  Inviargli il CAD delle geometrie
+- **Stampo**
+  Solo stampo sotto, sopra lamiera/sacco
+  Materiali stampo (alta temperatura, chiedere a Livio)
+- **Timone**
+  Da vedere, probabilmente in stampata singola con schiuma espandibile o due metà separate, vediamo.
 
 ---
 ## Tabella di marcia (Milestones)
