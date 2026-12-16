@@ -7,6 +7,16 @@ draft: false
 toc: true
 ---
 ---
+## Call SumToZero
+Licence expires in july 27 
+Extremely happy about the partnership and also to have met them at METS
+We would like to renew the same identical contract for another year
+As usual, we send a draft from our uni's default
+they eventually correct it
+we both sign it
+ecc...
+
+
 ## Mail sponsor
 - Intesa
 - Gli altri sponsor ai quali si pensava di chiedere
