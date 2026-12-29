@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/docs/audace/punti_riunione_taccani.md",
+                "file": "content/docs/audace/programma_26-27/programma_amministrazione_audace_26-27.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "punti_riunione_taccani"
+              "title": "programma_amministrazione_audace_26-27"
             }
           }
         ]
@@ -183,6 +183,7 @@
   },
   "active": "a46078f10db2f16a",
   "lastOpenFiles": [
+    "content/docs/audace/punti_riunione_taccani.md",
     "/content/docs/audace/punti_riunione_taccani.md",
     "/content/docs/audace/programma_26-27/programma_cantiere_audace_26-27.md",
     "/content/docs/audace/programma_26-27/programma_amministrazione_audace_26-27.md",

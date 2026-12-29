@@ -17,12 +17,11 @@ we both sign it
 ecc...
 
 
-## Mail sponsor
-- Intesa
-- Gli altri sponsor ai quali si pensava di chiedere
-- Parlato con BLS, ci danno le cose gratis ma per un logo in barca
-	- Fare lista di nuovi sponsor per i prossimi merch/scalo/barca/ecc
-- Parlato con ST, ci danno le cose gratis e mettiamo un loghetto da qualche parte
+## Nuove guidelines sponsor e uso dei media
+Stilare lista di sponsor che rientrano sotto i 2k (e che non sono assolutamente possibili da "gonfiare") e mandiamo un blocco di moduli a Bruno.
+- WD-40
+- Armare
+ 
 ## Open Badge
 **Quest'anno**
 Una roba al volo si potrebbe fare 1k di elettronica
